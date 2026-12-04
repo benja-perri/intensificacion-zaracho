@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Clima de Miramar</title>
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <h1>Clima de Miramar</h1>
+  <p class="autor">Benjamin Zaracho · 6° 3ª · E.E.S.T. N° 1 · Intensificación, 2° cuatrimestre</p>
+  <p>
+    Esta página muestra el clima típico de Miramar, en la costa de Buenos Aires.
+    No es el pronóstico de hoy. Son promedios de 1991 a 2020.
+  </p>
+  <p>
+    Fuente:
+    <a href="https://weatherandclimate.com/argentina/miramar" target="_blank">Weather and Climate — Miramar</a>.
+    Los números salen de Open-Meteo (ERA5), no de una planilla del Servicio Meteorológico Nacional.
+  </p>
+  <p class="mio">Me sirve para saber en que mes llueve mas y cuando hace frio para la huerta</p>
+  <h2>Ocho datos</h2>
+  <div class="tarjetas">
+    <article><h3>Tipo de clima</h3><p>Oceánico, Köppen Cfb</p></article>
+    <article><h3>Altura</h3><p>14 metros sobre el mar</p></article>
+    <article><h3>Media del año</h3><p>14,5 °C</p></article>
+    <article><h3>Mes más cálido</h3><p>Enero, máxima media 23,6 °C</p></article>
+    <article><h3>Mes más frío</h3><p>Julio, mínima media 6,6 °C</p></article>
+    <article><h3>Lluvia del año</h3><p>837 mm</p></article>
+    <article><h3>Mes más lluvioso</h3><p>Noviembre, 81 mm</p></article>
+    <article><h3>Mes más seco</h3><p>Mayo, 54 mm</p></article>
+  </div>
+  <h2>Tabla de los 12 meses</h2>
+  <table>
+    <tr><th>Mes</th><th>Máxima media (°C)</th><th>Mínima media (°C)</th><th>Lluvia (mm)</th></tr>
+    <tr><td>Enero</td><td>23,6</td><td>16,6</td><td>74</td></tr>
+    <tr><td>Febrero</td><td>23,1</td><td>16,8</td><td>77</td></tr>
+    <tr><td>Marzo</td><td>21,8</td><td>15,8</td><td>77</td></tr>
+    <tr><td>Abril</td><td>18,6</td><td>13,0</td><td>80</td></tr>
+    <tr><td>Mayo</td><td>15,5</td><td>10,5</td><td>54</td></tr>
+    <tr><td>Junio</td><td>12,8</td><td>7,8</td><td>62</td></tr>
+    <tr><td>Julio</td><td>11,6</td><td>6,6</td><td>60</td></tr>
+    <tr><td>Agosto</td><td>12,8</td><td>7,2</td><td>63</td></tr>
+    <tr><td>Septiembre</td><td>13,7</td><td>8,0</td><td>62</td></tr>
+    <tr><td>Octubre</td><td>16,0</td><td>10,0</td><td>80</td></tr>
+    <tr><td>Noviembre</td><td>18,9</td><td>12,3</td><td>81</td></tr>
+    <tr><td>Diciembre</td><td>22,0</td><td>14,8</td><td>68</td></tr>
+  </table>
+  <p>La fuente publica 837 mm en el total del año. Si sumás los doce meses da 838, porque cada mes está redondeado.</p>
+  <h2>Gráfico de lluvia</h2>
+  <p>La barra más alta es el mes con más milímetros. Noviembre llega a 81 mm.</p>
+  <div class="grafico">
+    <div class="col"><div class="barra" style="height: 91%"></div><span>Ene</span><small>74</small></div>
+    <div class="col"><div class="barra" style="height: 95%"></div><span>Feb</span><small>77</small></div>
+    <div class="col"><div class="barra" style="height: 95%"></div><span>Mar</span><small>77</small></div>
+    <div class="col"><div class="barra" style="height: 99%"></div><span>Abr</span><small>80</small></div>
+    <div class="col"><div class="barra" style="height: 67%"></div><span>May</span><small>54</small></div>
+    <div class="col"><div class="barra" style="height: 77%"></div><span>Jun</span><small>62</small></div>
+    <div class="col"><div class="barra" style="height: 74%"></div><span>Jul</span><small>60</small></div>
+    <div class="col"><div class="barra" style="height: 78%"></div><span>Ago</span><small>63</small></div>
+    <div class="col"><div class="barra" style="height: 77%"></div><span>Sep</span><small>62</small></div>
+    <div class="col"><div class="barra" style="height: 99%"></div><span>Oct</span><small>80</small></div>
+    <div class="col"><div class="barra" style="height: 100%"></div><span>Nov</span><small>81</small></div>
+    <div class="col"><div class="barra" style="height: 84%"></div><span>Dic</span><small>68</small></div>
+  </div>
+</body>
+</html>
