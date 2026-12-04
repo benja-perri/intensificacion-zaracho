@@ -15,6 +15,4 @@ https://benja-perri.github.io/intensificacion-zaracho/
 
 ## Video
 
-Pegar acá el link del video de YouTube (No listado), después de subirlo:
-
-https://youtu.be/PONER-EL-LINK
+https://youtu.be/wlGMFQMC340
