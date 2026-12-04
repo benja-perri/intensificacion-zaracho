@@ -1,0 +1,31 @@
+PROMPTS Y REVISIÓN
+Benjamin Zaracho · 6° 3ª · Intensificación, 2° cuatrimestre
+
+1) Qué le pedí a la IA
+Le pedí una página del clima de Miramar (Buenos Aires, costa atlántica)
+con datos reales de una fuente que se pueda abrir.
+Le pedí una tabla de los 12 meses, un gráfico de lluvia y tarjetas.
+Le pedí el link de la fuente y que no invente el pronóstico de hoy.
+
+2) Fuente
+https://weatherandclimate.com/argentina/miramar
+Promedios 1991-2020. Datos: Open-Meteo (ERA5, Copernicus).
+No es el pronóstico de esta semana.
+No es una estadística impresa del Servicio Meteorológico Nacional.
+
+3) Tres datos que revisé abriendo esa página
+- Enero, máxima media. En mi página dice 23,6 °C. En la fuente: January, Average high, 23.6°.
+  Resultado: _______________
+- Julio, mínima media. En mi página dice 6,6 °C. En la fuente: July, Average low, 6.6°.
+  Resultado: _______________
+- Lluvia de todo el año. En mi página dice 837 mm. En la fuente: Year, Precipitation, 837.
+  Resultado: _______________
+
+Si el número es el mismo, escribí "Coincide". Si no, corregí la tabla.
+
+Nota: la fuente pone 837 mm en el total. Sumando los 12 meses da 838, porque cada mes está redondeado.
+
+4) Tres cambios que hice a mano, sin usar la IA
+- Cambié la frase del recuadro amarillo por una frase mía.
+- Cambié el color de fondo en estilos.css (background-color del body).
+- Cambié el color de la barra del gráfico cuando paso el mouse (.barra:hover).
