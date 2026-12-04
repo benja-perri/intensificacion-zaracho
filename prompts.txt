@@ -1,31 +1,31 @@
-PROMPTS Y REVISIÓN
+PROMPTS Y REVISION
 Benjamin Zaracho · 6° 3ª · Intensificación, 2° cuatrimestre
 
-1) Qué le pedí a la IA
-Le pedí una página del clima de Miramar (Buenos Aires, costa atlántica)
-con datos reales de una fuente que se pueda abrir.
-Le pedí una tabla de los 12 meses, un gráfico de lluvia y tarjetas.
-Le pedí el link de la fuente y que no invente el pronóstico de hoy.
+1) que le pedi a la IA
+le pedi una pagina del clima de Miramar (Buenos Aires, costa atlántica)
+con datos reales de una fuente que se pueda abrir
+le pedi una tabla de los 12 meses, un gráfico de lluvia y tarjetas
+le pedi tambien el link de la fuente y que no invente el pronóstico de hoy
 
 2) Fuente
 https://weatherandclimate.com/argentina/miramar
-Promedios 1991-2020. Datos: Open-Meteo (ERA5, Copernicus).
-No es el pronóstico de esta semana.
-No es una estadística impresa del Servicio Meteorológico Nacional.
+Promedios 1991-2020. datos: Open-Meteo (ERA5, Copernicus).
+no es el pronostico de esta semana.
+no es una estadistica impresa del Servicio Meteorológico Nacional.
 
-3) Tres datos que revisé abriendo esa página
-- Enero, máxima media. En mi página dice 23,6 °C. En la fuente: January, Average high, 23.6°.
-  Resultado: _______________
-- Julio, mínima media. En mi página dice 6,6 °C. En la fuente: July, Average low, 6.6°.
-  Resultado: _______________
-- Lluvia de todo el año. En mi página dice 837 mm. En la fuente: Year, Precipitation, 837.
-  Resultado: _______________
+3) tres datos que revise abriendo esa pagina
+- Enero, maxima media. en mi pagina dice 23,6 °C. en la fuente: January, Average high, 23.6°.
+  resultado: verificado
+- Julio, minima media. en mi pagina dice 6,6 °C. en la fuente: July, Average low, 6.6°.
+  resultado: verificado
+- lluvia de todo el año. en mi pagina dice 837 mm. en la fuente: Year, Precipitation, 837.
+  resultado: verificafo
 
-Si el número es el mismo, escribí "Coincide". Si no, corregí la tabla.
+si el numero es el mismo, escribi verificado. si no, corregi la tabla.
 
-Nota: la fuente pone 837 mm en el total. Sumando los 12 meses da 838, porque cada mes está redondeado.
+nota: la fuente pone 837 mm en el total. sumando los 12 meses da 838, porque cada mes esta redondeado.
 
-4) Tres cambios que hice a mano, sin usar la IA
-- Cambié la frase del recuadro amarillo por una frase mía.
-- Cambié el color de fondo en estilos.css (background-color del body).
-- Cambié el color de la barra del gráfico cuando paso el mouse (.barra:hover).
+4) tres cambios que hice a mano, sin usar la IA
+- cambie la frase del recuadro amarillo por una frase mia
+- cambie el color de fondo en estilos.css (background-color del body)
+- cambie el color de la barra del gráfico cuando paso el mouse (.barra:hover)
